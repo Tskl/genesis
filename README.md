@@ -2,6 +2,8 @@
 
 Move the rain to the other side of a river and compare what happens to the creatures there with the same valley left alone.
 
+**[Open the live demo](https://tskl.github.io/genesis/)** or [go straight to the moment in the picture](https://tskl.github.io/genesis/#replay=1&seed=42&rain=310e&tick=1780&pick=82&check=8d9a35ba).
+
 ![Two maps of the same valley at 59.3 seconds. On the left the rain moved east at 10.3 seconds and the Vetch family has 17 living members. On the right the rain stayed west and the family has 5.](docs/comparison.png)
 
 *Seed 42, rain moved on tick 310, observed at tick 1,780 with version 1 of the rules. The same counts are checked in `tests/twin.test.ts`.*
