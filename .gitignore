@@ -1,0 +1,9 @@
+node_modules/
+dist/
+experiment-output/
+*.log
+.DS_Store
+.env*
+# Working notes, not part of the project
+GENESIS.md
+GENESIS-RELEASE.md
